@@ -13,7 +13,7 @@ def calc_all_cards(cards):
         
         
 def calc_one_card(card):
-    val = {7: 0, "j": 0, "Q": 12, "K": 13}
+    val = {"A": 1, 7: 0, "j": 0, "Q": 12, "K": 13}
     if val.get(card[0]) is None:
         return card[0]
     else:

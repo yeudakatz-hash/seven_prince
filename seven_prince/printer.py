@@ -2,10 +2,10 @@
 
 
 
-def print_start(name, cards, top):
+def print_start(cards, top):
     name = input(f"""
 ============================================
-Name: {name}""")
+Name?> """)
     print_start_part_two(cards, top)
     return name
 
@@ -19,8 +19,6 @@ Top discard: {top}
 """)
     
     
-    
-    
 def print_menu():
     choose = input(f"""
 ============================================
@@ -30,3 +28,17 @@ def print_menu():
 Choice?> 
 """)
     return choose
+
+
+
+def print_menu_one():
+    choose = input("""
+1. Discard this card
+2. Replace one of your cards
+Choice?> 
+""")
+    return choose
+
+
+def print_end():
+    pass

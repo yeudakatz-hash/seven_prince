@@ -7,5 +7,13 @@ from .validations import validate_name
 def start():
     deck = create_deck()
     player_cards, computer_cards, cards = dealer(deck)
-    name = validate_name()
-    print_start(name, player_cards , cards.pop())
+    discard = []
+    discard.append(cards.pop())
+    # name = validate_name()
+    name = print_start(player_cards , discard)
+    turns()    
+    
+def turns():
+    player_turn()
+    computer_turn()
+    
