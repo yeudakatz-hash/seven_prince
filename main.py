@@ -1,9 +1,11 @@
 from seven_prince.deck import *
-from seven_prince.deal import dealer
+from seven_prince.start_game import *
 
 
 
 
 
 def main():
+    start()
     
+main()

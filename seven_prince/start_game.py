@@ -2,6 +2,11 @@ from .deal import dealer
 from .deck import create_deck
 from .printer import *
 from .validations import validate_name
+from .player_turn import *
+from .computer_turn import *
+
+
+
 
 
 def start():

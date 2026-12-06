@@ -1,4 +1,4 @@
-from printer import *
+from .printer import *
 
 ####צריכה גם לקבל את הפח
 def player_turn(player_cards, cards, discard, open_player_cards):
